@@ -1,0 +1,12 @@
+<h1><span>🔧 TerraForge-Engine – Compatibility</span></h1><p><span>Welcome to the official compatibility documentation for </span><strong><span>TerraForge-Engine</span></strong><span>!</span></p><p><span>This page provides information about compatibility between TerraForge-Engine and Farming Simulator 25 (FS25), including supported versions, requirements, dependencies, and known compatibility considerations.</span></p><h2><span>🚜 Farming Simulator 25 Compatibility</span></h2><p><span>TerraForge-Engine is intended for use within the Farming Simulator 25 ecosystem.</span></p><p><span>Compatibility information will be maintained here as supported versions are verified.</span></p><p><strong><span>Important:</span></strong><span> Compatibility with specific game versions has not yet been confirmed in this documentation.</span></p><h2><span>📋 Compatibility Information</span></h2>
+Component | Compatibility Status
+-- | --
+Farming Simulator 25 | Target platform
+FS25 Game Updates | To be verified
+Windows | To be verified
+Linux | To be verified
+macOS | To be verified
+Third-party Mods | To be verified
+External Dependencies | To be documented
+
+<h2><span>🐛 Reporting Compatibility Problems</span></h2><p><span>If you experience compatibility problems, please provide:</span></p><ul><li><p><span>TerraForge-Engine version.</span></p></li><li><p><span>Farming Simulator 25 version.</span></p></li><li><p><span>Operating system.</span></p></li><li><p><span>Description of the problem.</span></p></li><li><p><span>Error messages or logs.</span></p></li><li><p><span>Steps to reproduce the issue.</span></p></li></ul><p><span>You can report problems through the project's GitHub Issues section.</span></p><h2><span>📚 Related Documentation</span></h2><ul><li><p><span>[[Home]]</span></p></li><li><p><span>[[Introduction]]</span></p></li><li><p><span>[[Getting Started]]</span></p></li><li><p><span>[[FS25 Overview]]</span></p></li><li><p><span>[[Supported Versions]]</span></p></li><li><p><span>[[Installation Guide]]</span></p></li><li><p><span>[[Troubleshooting]]</span></p></li><li><p><span>[[FAQ]]</span></p></li></ul><div><hr></div><p><strong><span>TerraForge-Engine</span></strong></p><p><span>🌱 Build together. Farm together. Grow together.</span></p><p><em><span>Official Compatibility Documentation | FS25</span></em></p>
